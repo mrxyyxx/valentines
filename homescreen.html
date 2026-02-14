@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Valentines..</title>
+    <link rel="stylesheet" href="homescreen.css">
+  </head>
+  <body>
+    <div class="container">
+
+  <div class="page active" id="page1">
+    <h1>Happy Valentine's Day! ;))</h1>
+
+    <a href="messages.html"><div class="buttons">
+
+      <div class="flower" onclick="showText()">
+        <svg viewBox="0 0 220 220">
+          <circle cx="110" cy="40" r="48" fill="#f3edff"/>
+          <circle cx="40" cy="110" r="48" fill="#f3edff"/>
+          <circle cx="180" cy="110" r="48" fill="#f3edff"/>
+          <circle cx="110" cy="180" r="48" fill="#f3edff"/>
+          <circle cx="110" cy="110" r="48" fill="#c7b3f5"/>
+        </svg>
+        <div class="flower-center">
+          <span>💬</span>
+        </div>
+      </div>
+    </a>
+
+      <a href="photos.html"><div class="flower" onclick="showImages()">
+        <svg viewBox="0 0 220 220">
+          <circle cx="110" cy="40" r="48" fill="#f3edff"/>
+          <circle cx="40" cy="110" r="48" fill="#f3edff"/>
+          <circle cx="180" cy="110" r="48" fill="#f3edff"/>
+          <circle cx="110" cy="180" r="48" fill="#f3edff"/>
+          <circle cx="110" cy="110" r="48" fill="#c7b3f5"/>
+        </svg>
+        <div class="flower-center">
+          <span>🖼</span>
+        </div>
+      </div>
+    </a>
+
+      <a href="music.html"><div class="flower" onclick="toggleMusic()">
+        <svg viewBox="0 0 220 220">
+          <circle cx="110" cy="40" r="48" fill="#f3edff"/>
+          <circle cx="40" cy="110" r="48" fill="#f3edff"/>
+          <circle cx="180" cy="110" r="48" fill="#f3edff"/>
+          <circle cx="110" cy="180" r="48" fill="#f3edff"/>
+          <circle cx="110" cy="110" r="48" fill="#c7b3f5"/>
+        </svg>
+        <div class="flower-center">
+          <span>🎵</span>
+        </div>
+      </div>
+      </a>
+
+    </div>
+  </div>
+
+  <div class="page" id="page2">
+    <h1>More memories coming soon 💜</h1>
+  </div>
+
+  <a href="valentine.html"><div class="nav">
+    <button onclick="prevPage()">← Previous page</button></a>
+  </div>
+
+</div>
+
+<audio id="music" loop>
+  <source src="your-music-file.mp3" type="audio/mpeg">
+</audio>
+<script src="homescreen.js"></script>
+  </body>
+</html>

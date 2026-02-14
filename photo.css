@@ -1,0 +1,146 @@
+body{
+    margin:0;
+    background: #d6c3ff;
+}
+
+.container{
+    width:1200px;
+    height:950px; /* MORE SPACE */
+    margin:40px auto;
+    position:relative;
+}
+
+/* MAIN POLAROID */
+.main-photo{
+    width:370px;
+    padding:18px;
+    background:#d8c2f0;
+    transform:rotate(-4deg);
+    box-shadow:0 15px 25px rgba(0,0,0,0.25);
+    position:absolute;
+    left:60px;
+    top:80px;
+}
+
+.main-photo img{
+    width:100%;
+}
+
+/* Cute mini quote near main photo */
+.mini-quote{
+    position:absolute;
+    left:80px;
+    top:500px;
+    font-family:'Patrick Hand', cursive;
+    font-size:26px;
+    color:#6e52b5;
+}
+
+/* STACKED PHOTOS */
+.stack{
+    position:absolute;
+    left:470px;
+    top:100px;
+}
+
+.stack img{
+    width:200px;
+    display:block;
+    margin-bottom:18px;
+    transform:rotate(4deg);
+    box-shadow:0 8px 18px rgba(0,0,0,0.25);
+}
+
+/* Calendar */
+.calendar{
+    position:absolute;
+    right:220px;
+    top:100px;
+    background:#8e6bd8;
+    width:220px;
+    height:240px;
+    border-radius:12px;
+    color:white;
+    text-align:center;
+    padding-top:25px;
+    box-shadow:0 12px 20px rgba(0,0,0,0.25);
+}
+
+.calendar h3{
+    margin:0;
+    font-family:'Playfair Display', serif;
+    font-size:26px;
+}
+
+.calendar h1{
+    margin:25px 0 0 0;
+    font-family:'Playfair Display', serif;
+    font-size:80px;
+}
+
+/* Purple Hearts */
+.heart{
+    position:absolute;
+    width:35px;
+}
+
+.heart1{ right:170px; top:120px; }
+.heart2{ right:130px; top:170px; }
+
+/* MAIN TEXT */
+.text{
+    position:absolute;
+    bottom:300px; /* moved up */
+    left:250px;
+    font-family:'Parisienne', cursive;
+    font-size:50px;
+    color:#7c5ac2;
+}
+
+.highlight{
+    font-family:'Playfair Display', serif;
+    font-size:65px;
+    font-weight:700;
+    color:#5e3fa8;
+}
+
+/* Bottom Section */
+.bottom{
+    position:absolute;
+    bottom:80px; /* lower */
+    left:120px;
+    display:flex;
+    gap:60px;
+}
+
+.bottom div{
+    background:#d8c2f0;
+    padding:18px;
+    box-shadow:0 15px 25px rgba(0,0,0,0.25);
+    position:relative;
+}
+
+.bottom img{
+    width:280px;
+}
+
+/* Cute quote under bottom photos */
+.bottom-quote{
+    position:absolute;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    font-family:'Patrick Hand', cursive;
+    font-size:28px;
+    color:#6e52b5;
+}
+
+/* Sparkle Doodles */
+.sparkle{
+    position:absolute;
+    font-size:28px;
+    color:#8e6bd8;
+}
+
+.sparkle1{ top:60px; left:420px; }
+.sparkle2{ bottom:200px; right:200px; }

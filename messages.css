@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at top, #f1e9ff, #d6c3ff);
+  overflow-x: hidden;
+}
+
+/* 🌙 Floating stars */
+.star {
+  position: fixed;
+  width: 4px;
+  height: 4px;
+  background: white;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0.8;
+  box-shadow: 0 0 10px white;
+}
+
+/* ✉️ Envelope Screen */
+#envelope-screen {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.envelope {
+  width: 420px;
+  height: 280px;
+  background: #9f7aea;
+  position: relative;
+  border-radius: 0 0 16px 16px;
+  cursor: pointer;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+}
+
+.envelope::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #b794f4;
+  clip-path: polygon(0 0, 100% 0, 50% 55%);
+}
+
+.envelope-text {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  color: #fdfbff;
+  font-size: 16px;
+  opacity: 0.85;
+}
+
+/* 📜 Paper Website */
+#paper-site {
+  display: none;
+  min-height: 100vh;
+  background: #fffaff;
+  box-shadow: inset 0 0 80px rgba(155,120,200,0.25);
+  padding: 80px 24px;
+}
+
+/* candle glow */
+#paper-site::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top, rgba(255,220,180,0.25), transparent 50%);
+  pointer-events: none;
+}
+
+.paper {
+  max-width: 680px;
+  margin: auto;
+  color: #5a3d88;
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+/* music toggle */
+.music-btn {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  background: #b794f4;
+  color: white;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 16px;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}

@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle at top, #e6d9ff, #c7b3f5);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.heart {
+  position: fixed;
+  top: -30px;
+  font-size: 26px;
+  color: rgba(180,150,255,0.6);
+  animation: fall linear infinite;
+  pointer-events: none;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(120vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.container {
+  text-align: center;
+  color: #4b2b7f;
+  z-index: 2;
+  padding: 40px;
+}
+
+h1 {
+  font-size: 3.4rem;
+  margin-bottom: 90px;
+  text-shadow: 0 6px 15px rgba(120,80,200,0.25);
+}
+
+/* FLOWER BUTTONS */
+.buttons {
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+  margin-bottom: 100px;
+}
+
+.flower {
+  width: 240px;
+  height: 240px;
+  cursor: pointer;
+  transition: transform 0.35s ease;
+  filter: drop-shadow(0 14px 26px rgba(80,40,160,0.25));
+  position: relative;
+  padding: 20px; /* prevents cutting */
+  box-sizing: border-box;
+}
+
+.flower:hover {
+  transform: scale(1.18) rotate(2deg);
+}
+
+.flower svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.flower-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.flower-center span {
+  font-size: 50px;
+}
+
+.flower-center p {
+  font-size: 20px;
+  margin-top: 12px;
+  color: #5a2d91;
+  font-weight: 600;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  width: 720px;
+  margin: auto;
+}
+
+.nav button {
+  font-size: 22px;
+  padding: 18px 34px;
+  border-radius: 20px;
+  border: none;
+  background: rgba(190,160,255,0.35);
+  color: #4b2b7f;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+}
+
+.nav button:hover {
+  background: rgba(190,160,255,0.55);
+}
+
+/* Pages */
+.page { display: none; }
+.page.active { display: block; }

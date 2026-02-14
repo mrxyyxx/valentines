@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #5f2c82, #a4508b);
+}
+
+/* TITLE */
+.title {
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 2px;
+    text-shadow: 0 0 20px rgba(255,255,255,0.6);
+    animation: glow 3s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px rgba(255,255,255,0.5); }
+    to { text-shadow: 0 0 25px rgba(255,255,255,0.9); }
+}
+
+/* Song Card */
+.song {
+    position: absolute;
+    width: 260px;
+    padding: 12px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    cursor: grab;
+    animation: float 5s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+.song img {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.song h3 {
+    margin: 0;
+    font-size: 15px;
+}
+
+.song p {
+    margin: 3px 0 0;
+    font-size: 13px;
+    opacity: 0.8;
+}
